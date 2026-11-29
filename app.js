@@ -12,7 +12,7 @@
     rates: E.clone(config.rates),  // 이 견적에 적용할 비율 (내부용에서 수정 가능)
     docView: STAFF ? 'internal' : 'customer',
     mode: null,                    // 'full' | 'single'
-    pyeong: 32,
+    pyeong: 34,
     qtyOverride: {},               // 추정 수량 수동 수정값
     extras: [],                    // 상담 페이지: 직접 추가한 항목 [{name, spec, qty, unit, price}]
     sels: {                        // 시공 방식별 선택 상태
@@ -145,7 +145,7 @@
       !entryOnly && E.minFor(cat, item, state.mode)
         ? (state.mode === 'single' && item.minAmountSingle
             ? `철거·폐기물 포함, 최소 진입비 ${E.won(disp(E.minFor(cat, item, state.mode)))}원`
-            : `최소 ${E.won(disp(E.minFor(cat, item, state.mode)))}원`)
+            : `최소 진입비 ${E.won(disp(E.minFor(cat, item, state.mode)))}원 (VAT 별도)`)
         : ''
     ].filter(Boolean).join(' · ');
     return `
@@ -468,7 +468,7 @@
         <tr>
           <td class="c no">${++no}</td>
           <td>${E.esc(l.item.name)}</td>
-          <td>${E.esc(l.option.name)}${l.minApplied ? ' <small>(최소 금액 적용)</small>' : ''}${state.mode === 'single' && l.item.minAmountSingle && !l.entryFee ? ' <small>(폐기물 포함)</small>' : ''}</td>
+          <td>${E.esc(l.option.name)}${l.minApplied ? ' <small>(최소 진입비 적용)</small>' : ''}${state.mode === 'single' && l.item.minAmountSingle && !l.entryFee ? ' <small>(폐기물 포함)</small>' : ''}</td>
           <td class="num">${l.qty}</td>
           <td class="c">${E.esc(l.unit)}</td>
           <td class="num">${E.won(l.price)}</td>

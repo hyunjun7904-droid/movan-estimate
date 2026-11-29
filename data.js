@@ -609,15 +609,15 @@ window.DEFAULT_CONFIG = {
           "options": [
             {
               "name": "한샘 베이직 붙박이장 (B2 도어)",
-              "price": 97600
+              "price": 121500
             },
             {
               "name": "한샘 베이직 붙박이장 + 파우더장(서랍형)",
-              "price": 120800
+              "price": 155400
             },
             {
               "name": "한샘 반침 다용도장 (화이트 PP)",
-              "price": 97600
+              "price": 121500
             }
           ],
           "modes": [
@@ -639,7 +639,7 @@ window.DEFAULT_CONFIG = {
           "options": [
             {
               "name": "한샘 현관장 (행잉) 기본형",
-              "price": 96000
+              "price": 119100
             }
           ],
           "defaultOpt": 0
@@ -726,7 +726,7 @@ window.DEFAULT_CONFIG = {
           "name": "바닥재",
           "basis": "floor",
           "defaultOn": true,
-          "defaultOpt": 2,
+          "defaultOpt": 1,
           "defaultOptSingle": 0,
           "options": [
             {
@@ -736,10 +736,6 @@ window.DEFAULT_CONFIG = {
               "basis": "supply",
               "factor": 1.8,
               "roundUp": true
-            },
-            {
-              "name": "강화마루",
-              "price": 105000
             },
             {
               "name": "강마루",
@@ -766,14 +762,11 @@ window.DEFAULT_CONFIG = {
           "defaultOn": false,
           "options": [
             {
-              "name": "일반 필름 (필름지+시공, 문짝 양면·문틀)",
-              "price": 240000
-            },
-            {
-              "name": "고급 필름 (필름지+시공, 문짝 양면·문틀)",
-              "price": 330000
+              "name": "필름 (필름지+시공, 문짝 양면·문틀·문선, 민자 기준)",
+              "price": 178700
             }
           ],
+          "minAmount": 258621,
           "modes": [
             "full",
             "single"
@@ -959,7 +952,7 @@ window.DEFAULT_CONFIG = {
           "options": [
             {
               "name": "조명 기본 교체 (자재 별도)",
-              "price": 30000
+              "price": 35000
             }
           ],
           "modes": [

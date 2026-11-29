@@ -59,7 +59,7 @@
     if (ov.rooms != null) rooms = Number(ov.rooms) || 0;
     if (ov.baths != null) baths = Number(ov.baths) || 0;
     const balconies = p < 25 ? 1 : p < 40 ? 2 : 3;
-    const doors = rooms + baths + 1; // 방문 + 욕실문 + 다용도실/드레스룸
+    const doors = 5; // 실내 문짝 기본 5개 고정 (화면에서 수정 가능)
     const kitchen = 2.5; // 주방 길이 기본값 (m), 화면에서 수정 가능
     const floor = Math.round(Math.max(1, exclusiveM2 / PYEONG_M2 - baths * BATH_PYEONG));
     return {
@@ -236,7 +236,8 @@
           const lq = perUnit ? qty : 1;
           lines.push({ item, option: { name: minApplied ? (item.entryName ? item.entryName + (item.entryDesc ? ' (' + item.entryDesc + ')' : '') : '최소 진입비 (철거·폐기물 포함)') : opt.name + ' · 폐기물 포함' }, qty: lq, unit: '식', price: Math.round(amount / lq), amount, entryFee });
         } else {
-          lines.push({ item, option: opt, qty, unit: unitOf(item, opt), price, amount, minApplied });
+          // 최소 진입비가 적용되면 표의 단가도 금액에 맞춰 표시 (예: 필름 1짝 = 30만)
+          lines.push({ item, option: opt, qty, unit: unitOf(item, opt), price: minApplied ? Math.round(amount / qty) : price, amount, minApplied });
         }
       });
       if (lines.length) {
