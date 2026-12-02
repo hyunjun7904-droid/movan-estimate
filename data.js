@@ -960,6 +960,34 @@ window.DEFAULT_CONFIG = {
           ]
         },
         {
+          "id": "aircon",
+          "name": "시스템에어컨",
+          "desc": "LG 휘센 프리미엄 무광 4HP · 실외기 1대 + 실내기 3대(18·6·5평형) · 실외기·실내기·리모컨, 동배관·보온재·드레인, 실외기 받침대, 설치·시운전 포함",
+          "basis": "set",
+          "defaultOn": false,
+          "options": [
+            {
+              "name": "LG 프리미엄 4HP 3대 · 선배관(2일) · 단배관",
+              "price": 4672700
+            },
+            {
+              "name": "LG 프리미엄 4HP 3대 · 선배관(2일) · 다배관",
+              "price": 4536400
+            },
+            {
+              "name": "LG 프리미엄 4HP 3대 · 후시공(1일) · 단배관",
+              "price": 4400000
+            },
+            {
+              "name": "LG 프리미엄 4HP 3대 · 후시공(1일) · 다배관",
+              "price": 4263600
+            }
+          ],
+          "modes": [
+            "full"
+          ]
+        },
+        {
           "id": "switch",
           "name": "스위치·콘센트 교체",
           "basis": "supply",
